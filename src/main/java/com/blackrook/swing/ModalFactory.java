@@ -1023,6 +1023,7 @@ public final class ModalFactory
 		
 		centerContent = new JPanel();
 		centerContent.setBorder(createEmptyBorder(4, 4, 4, 4));
+		centerContent.setLayout(new BorderLayout());
 		centerContent.add(BorderLayout.CENTER, contentPane);
 		
 		if (buttons.length > 0)
